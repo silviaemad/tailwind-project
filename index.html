@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <title>NutriCook</title>
+        <meta charset="UTF-8">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="css/all.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+
+    <body class="bg-[#fdfdfd]">
+        
+        <header class="flex justify-between items-center px-10 py-6  sticky top-0 z-50 bg-white/80 ">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl font-bold text-[#4b7c38]">Nutri<span class="text-[#000000]">Cook</span></span>
+                <span class="text-xs bg-[#e8f3e0] text-[#4b7c38] px-2 py-1 rounded-full font-medium">Healthy Lifestyle</span>
+            </div>
+
+            <div class="relative group">
+                <button class="md:hidden text-[#2d3e26] text-2xl p-2 rounded-lg bg-[#e8f3e0]">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <nav class="hidden md:flex md:flex-row gap-8 text-[#2d3e26] font-medium 
+                            absolute md:static top-full right-0 mt-2 md:mt-0 bg-white md:bg-transparent 
+                            shadow-xl md:shadow-none rounded-xl md:rounded-none p-6 md:p-0 
+                            min-w-[200px] md:min-w-0 z-50 group-hover:flex flex-col md:row transition-all">
+                    
+                    <a href="#" class="hover:text-[#4b7c38] transition py-2 md:py-0 border-b md:border-none border-gray-50">Home</a>
+                    <a href="#" class="hover:text-[#4b7c38] transition py-2 md:py-0 border-b md:border-none border-gray-50">Recipes</a>
+                    <a href="#" class="hover:text-[#4b7c38] transition py-2 md:py-0 border-b md:border-none border-gray-50">Meal Plans</a>
+                    <a href="#" class="hover:text-[#4b7c38] transition py-2 md:py-0 border-b md:border-none border-gray-50">Our Chefs</a>
+                    <a href="#" class="hover:text-[#4b7c38] transition py-2 md:py-0">Contact Us</a>
+                </nav>
+            </div>
+                    
+
+            <button class="bg-[#4b7c38] text-white px-6 py-2 rounded-lg font-bold hover:bg-[#3d662e] transition shadow-lg shadow-blue-200">
+                Get Started
+            </button>
+
+        </header><!-- closed header -->
+
+        <!-- //////////////////////////////////////////////////////////// -->
+          <main class="max-w-7xl mx-auto px-6 pt-16 pb-32 flex flex-col md:flex-row items-center gap-12">
+        
+            <div class="md:w-1/2 space-y-8 ">
+                <h1 class="text-5xl md:text-6xl font-bold text-[#2d3e26] leading-[1.1]">
+                    We Create <span class="text-[#4b7c38]">Healthy</span> <br>
+                    <span class="text-[#4b7c38]">Success</span> for Your <br>
+                    Life
+                </h1>
+                
+                <p class="text-gray-500 text-lg max-w-lg leading-relaxed">
+                    We provide integrated nutrition plans that help your body grow and increase energy through innovative healthy recipes.
+                </p>
+
+                <div class="flex flex-wrap gap-4 text-sm font-semibold text-[#2d3e26]">
+                    <div class="flex items-center rounded gap-2 bg-[#e8f3e0]">
+                        <span class="bg-[#4b7c38] text-white rounded-full p-1 text-[10px]"><i class="fa-solid fa-check"></i></span> 500+ Recipes
+                    </div>
+                    <div class="flex items-center rounded gap-2 bg-[#e8f3e0]">
+                        <span class="bg-[#4b7c38] text-white rounded-full p-1 text-[10px]"><i class="fa-solid fa-check"></i></span> Professional Chefs
+                    </div>
+                    <div class="flex items-center rounded gap-2 bg-[#e8f3e0]">
+                        <span class="bg-[#4b7c38] text-white rounded-full p-1 text-[10px]"><i class="fa-solid fa-check"></i></span> Health Tracking
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <button class="bg-[#4b7c38] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#3d662e] transition shadow-xl shadow-blue-200">
+                        Start Your Journey Now
+                    </button>
+                    <button class="flex items-center gap-2 text-[#2d3e26] border border-[#e8f3e0] rounded-xl font-bold hover:text-[#4b7c38] transition px-4 py-2">
+                        <span class="w-10 h-10 flex items-center justify-center bg-white rounded-full shadow-md text-[#4b7c38]"><i class="fas fa-play ml-1"></i></span>
+                        Watch the Recipes
+                    </button>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 relative">
+                <div class="w-full h-[500px] bg-gradient-to-br from-[#a7d397] to-[#4b7c38] rounded-[40px] shadow-2xl relative overflow-hidden">
+                    <img src="./images/main.avif" 
+                        class="w-full h-full object-cover mix-blend-overlay opacity-80" alt="Healthy Food">
+                    
+                </div>
+
+                <div class="absolute -bottom-6 -left-10 bg-white p-6 border border-[#e8f3e0] rounded-3xl shadow-2xl flex items-center gap-4 animate-bounce-slow">
+                    <div class="bg-[#e8f3e0] p-3 rounded-2xl">
+                        <span class="text-2xl"><i class="fa-solid fa-users"></i></span>
+                    </div>
+                    <div>
+                        <p class="text-xs text-gray-400 font-bold">Healthy Meals</p>
+                        <p class="text-xl font-black text-[#2d3e26]">+1,200</p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- //////////////////////////////////////////////////////////////////////////////// -->
+        <section class="max-w-7xl mx-auto px-10 pt-20 pb-32 bg-[#fdfdfd]">
+            
+            <div class="text-center mb-16 space-y-3">
+                <h2 class="text-4xl font-extrabold text-[#2b8c38]">Our Features</h2>
+                <p class="text-xl text-gray-500 leading-tight"> Discover a world where gourmet taste meets scientific nutrition to fuel your daily success </p>
+                <div class="w-32 h-0.5 mx-auto mt-6 bg-[#4b7c38] "></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <div class=" group  bg-white p-10 rounded-3xl shadow-xl hover:border hover:border-[#4b7c38] shadow-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="  group-hover:bg-[#4b7c38] w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-8">
+                        <span class="text-3xl text-[#4b7c38] group-hover:text-white"><i class="fa-solid fa-bowl-food"></i></span>
+                    </div>
+                    
+                    <h3 class="text-3xl font-bold text-[#2d3e26] mb-6">Mediterranean Quinoa Salad</h3>
+                    <p class="text-gray-500 mb-8 leading-relaxed">Discover a vibrant medley of fresh vegetables and zesty flavors, curated for a balanced and nourishing experience.</p>
+                    
+                    <div class="space-y-3 text-sm font-semibold text-[#4b7c38]">
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Vegan Recipe
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> High Fiber
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Perfect for Lunch
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group hover:border hover:border-[#c68a4c] bg-white p-10 rounded-3xl shadow-xl shadow-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-16 h-16 bg-[#fefce8] rounded-2xl  flex items-center justify-center mb-8 group-hover:bg-[#c68a4c]">
+                        <span class="text-3xl text-[#c68a4c] group-hover:text-white"><i class="fa-solid fa-egg"></i></span>
+                    </div>
+                    
+                    <h3 class="text-3xl font-bold text-[#2d3e26] mb-6">Avocado Breakfast Boat</h3>
+                    <p class="text-gray-500 mb-8 leading-relaxed">Fuel your morning with protein-packed avocado cups, featuring baked eggs and a sprinkle of wholesome goodness.</p>
+                    
+                    <div class="space-y-3 text-sm font-semibold text-[#4b7c38]">
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Quick & Easy
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Low Carb
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Energizing Start
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group hover:border hover:border-[#0284c7] bg-white p-10 rounded-3xl shadow-xl shadow-gray-100 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-16 h-16 bg-[#f0f9ff]  group-hover:bg-[#0284c7] rounded-2xl flex items-center justify-center mb-8">
+                        <span class="text-3xl text-[#0284c7] group-hover:text-white"><i class="fa-solid fa-coffee"></i></span>
+                    </div>
+                    
+                    <h3 class="text-3xl font-bold text-[#2d3e26] mb-6">Creamy Pumpkin Soup</h3>
+                    <p class="text-gray-500 mb-8 leading-relaxed">Embrace cozy evenings with a velvety blend of roasted pumpkin and spices, creating a truly comforting and nutritious meal.</p>
+                    
+                    <div class="space-y-3 text-sm font-semibold text-[#4b7c38]">
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Comfort Food
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Immunity Boost
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class=" text-[#4b7c38] rounded-full p-1 text-[13px]"><i class="fa-solid fa-check"></i></span> Family Friendly
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- ///////////////////////////////////////////////////////////////////// -->
+
+        <section class="w-full bg-gradient-to-r from-[#4b7c38] to-[#6da354] py-16">
+            <div class="max-w-7xl mx-auto px-10">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+                    
+                    <div class="space-y-2">
+                        <h3 class="text-5xl font-black">+1200</h3>
+                        <p class="text-blue-100 font-medium text-sm tracking-wide uppercase">Healthy Recipes</p>
+                    </div>
+
+                    <div class="space-y-2 border-l border-white/20">
+                        <h3 class="text-5xl font-black">+5000</h3>
+                        <p class="text-blue-100 font-medium text-sm tracking-wide uppercase">Happy Cooks</p>
+                    </div>
+
+                    <div class="space-y-2 border-l border-white/20">
+                        <h3 class="text-5xl font-black">+25</h3>
+                        <p class="text-blue-100 font-medium text-sm tracking-wide uppercase">Nutrition Experts</p>
+                    </div>
+
+                    <div class="space-y-2 border-l border-white/20">
+                        <h3 class="text-5xl font-black">+15</h3>
+                        <p class="text-blue-100 font-medium text-sm tracking-wide uppercase">Years of Experience</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ///////////////////////////////////////////////////////////////////// -->
+         <section class="max-w-7xl mx-auto px-10 py-20 bg-[#fdfdfd]">
+    
+    <div class="text-center mb-16 space-y-2">
+        <h2 class="text-4xl font-extrabold text-[#2b8c38]">Our Culinary Experts</h2>
+        <p class="text-gray-500 text-xl">An elite group of the best nutritionists and world-class chefs.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+        
+        <div class="group bg-white rounded-[30px] overflow-hidden shadow-lg border border-gray-100 transition-all duration-500 hover:-translate-y-2">
+            <div class="h-56 bg-gradient-to-br from-[#a7d397] to-[#d1e0cc] flex items-center justify-center">
+                <div class=" bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm border border-white/30 text-white text-8xl font-bold italic"><i class="fa-solid fa-circle-user"></i></div>
+            </div>
+            <div class="h-56 absolute inset-0 bg-green-300/30 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#4b7c38] hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#4b7c38] hover:scale-110 transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#4b7c38] hover:scale-110 transition"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="p-6 text-center space-y-2">
+                <h4 class="text-xl font-bold text-gray-900">Chef Ahmed</h4>
+                <p class="text-[#4b7c38] font-semibold text-sm">Executive Chef</p>
+                <p class="text-gray-500 text-xs px-2 leading-relaxed">10 years of experience in Mediterranean cuisine.</p>
+            </div>
+        </div>
+
+        <div class="group bg-white rounded-[30px] overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+            <div class="h-56 bg-gradient-to-br from-[#fde68a] to-[#fef08a] flex items-center justify-center">
+                 <div class=" bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm border border-white/30 text-white text-8xl font-bold italic"><i class="fa-solid fa-circle-user"></i></div>
+            </div>
+            <div class="h-56 absolute inset-0 bg-yellow-300/30 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#a16207] hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#a16207] hover:scale-110 transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#a16207] hover:scale-110 transition"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="p-6 text-center space-y-2">
+                <h4 class="text-xl font-bold text-gray-900">Dr. Sara</h4>
+                <p class="text-[#a16207] font-semibold text-sm">Nutrition Specialist</p>
+                <p class="text-gray-500 text-xs px-2 leading-relaxed">Specialized in balanced meal planning and keto diets.</p>
+            </div>
+        </div>
+
+        <div class="group bg-white rounded-[30px] overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+            <div class="h-56 bg-gradient-to-br from-[#7dd3fc] to-[#bae6fd] flex items-center justify-center">
+                 <div class=" bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm border border-white/30 text-white text-8xl font-bold italic"><i class="fa-solid fa-circle-user"></i></div>
+            </div>
+            <div class="h-56 absolute inset-0 bg-blue-300/30 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#0369e1] hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#0369e1] hover:scale-110 transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#0369e1] hover:scale-110 transition"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="p-6 text-center space-y-2">
+                <h4 class="text-xl font-bold text-gray-900">Mohamed Ali</h4>
+                <p class="text-[#0369e1] font-semibold text-sm">Health Coach</p>
+                <p class="text-gray-500 text-xs px-2 leading-relaxed">Expert in food safety and natural lifestyle habits.</p>
+            </div>
+        </div>
+
+        <div class="group bg-white rounded-[30px] overflow-hidden shadow-lg border border-gray-100 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+            <div class="h-56 bg-gradient-to-br from-[#fdba74] to-[#fed7aa] flex items-center justify-center">
+                 <div class=" bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm border border-white/30 text-white text-8xl font-bold italic"><i class="fa-solid fa-circle-user"></i></div>
+            </div>
+            <div class="h-56 absolute inset-0 bg-orange-300/30 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#c2410c] hover:scale-110 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#c2410c] hover:scale-110 transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#c2410c] hover:scale-110 transition"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="p-6 text-center space-y-2">
+                <h4 class="text-xl font-bold text-gray-900">Noura Khaled</h4>
+                <p class="text-[#c2410c] font-semibold text-sm">Pastry Chef</p>
+                <p class="text-gray-500 text-xs px-2 leading-relaxed">Specialized in low-sugar and healthy desserts.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+   
+
+    <!-- ////////////////////////////////////////////////////////// -->
+     
+    <section class="bg-[#f8faf7] text-[#2d3a26] pt-20 pb-10 font-sans">
+        <div class="max-w-7xl mx-auto px-10">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 mb-20">
+                <div class="bg-[#ffffff] p-10 rounded-[40px] shadow-2xl border border-[#e2ede0]">
+                    <h2 class="text-3xl font-bold mb-8 text-[#4b7c38] ">Contact Us</h2>
+                    <form class="space-y-6">
+                        <input type="text" placeholder="Full Name" class="w-full bg-[#fcfdfc] border border-[#d1e0cc] rounded-xl px-6 py-4  outline-none focus:border-[#4b7c38] transition">
+                        <input type="email" placeholder="Email Address" class="w-full bg-[#fcfdfc] border border-[#d1e0cc] rounded-xl px-6 py-4 outline-none focus:border-[#4b7c38] transition">
+                        <textarea placeholder="Your message..." rows="4" class="w-full bg-[#fcfdfc] border border-[#d1e0cc] rounded-xl px-6 py-4  outline-none focus:border-[#4b7c38] transition"></textarea>
+                        <button class="w-full bg-[#4b7c38] hover:bg-[#3d662e] text-white font-bold py-4 rounded-xl shadow-lg transition">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <div class="flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-8 text-[#4b7c38]">Contact Information</h2>
+                        <div class="space-y-6">
+                            <div class="flex flex-row items-center gap-4">
+                                <div class="w-12 h-12 bg-[#e8f3e0] rounded-xl flex items-center justify-center text-[#4b7c38] shrink-0">
+                                    <i class="fas fa-location-dot text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Address</p>
+                                    <p class="font-semibold text-lg">Cairo, Egypt</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-row items-center gap-4">
+                                <div class="w-12 h-12 bg-[#e8f3e0] rounded-xl flex items-center justify-center text-[#4b7c38] shrink-0">
+                                    <i class="fas fa-phone text-xl"></i>
+                                </div>
+                                <div >
+                                    <p class="text-gray-400 text-sm">Phone</p>
+                                    <p class="font-semibold text-lg" dir="ltr">+20 123 456 7890</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-row items-center gap-4">
+                                <div class="w-12 h-12 bg-[#e8f3e0] rounded-xl flex items-center justify-center text-[#4b7c38] shrink-0">
+                                    <i class="fas fa-envelope text-xl"></i>
+                                </div>
+                                <div >
+                                    <p class="text-gray-400 text-sm">Email</p>
+                                    <p class="font-semibold text-lg">info@nutricook.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-10 w-full h-32 bg-gradient-to-r from-[#4b7c38] to-[#6da354] rounded-3xl flex items-center justify-center shadow-lg group">
+                        <span class="flex flex-row-reverse items-center gap-3 font-bold text-xl text-white">
+                            <i class="fas fa-map-marked-alt"></i>
+                            Site Map
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-[#d1e0cc] mb-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 px-4">
+                <p class="text-[#6c8564] text-sm italic">
+                    © 2026 <span class="text-[#4b7c38] font-bold">NutriCook</span>. All rights reserved.
+                </p>
+                <div class="flex items-center gap-6 text-[#4b7c38]">
+                    <a href="#" class="hover:text-[#c68a4c] transition text-xl"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-[#c68a4c] transition text-xl"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-[#c68a4c] transition text-xl"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-[#c68a4c] transition text-xl"><i class="fab fa-instagram"></i></a>
+                </div>
+
+            
+            </div>
+        </div>
+    </section>
+        
+
+    </body>
+</html>
